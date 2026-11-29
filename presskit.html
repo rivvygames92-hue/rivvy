@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Press Kit - Rivvy: Robot Runner</title>
+<meta name="description" content="Press kit for Rivvy: Robot Runner - fact sheet, description, screenshots, GIFs, logo and contact.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">RIVVY</a></header>
+<main>
+<section class="hero">
+  <div class="pics"><img class="icon" src="icon.png" alt="Rivvy app icon"><img class="bot" src="img/rivvy.png" alt="Rivvy the robot"></div>
+  <h1>Press Kit</h1>
+  <div class="tag">RIVVY: ROBOT RUNNER</div>
+  <a class="store" href="presskit/Rivvy_presskit.zip" download>Download everything (ZIP, 8.5 MB)</a>
+</section>
+<nav class="jump"><a href="#facts">Fact sheet</a><a href="#about">About</a><a href="#features">Features</a><a href="#shots">Screenshots</a><a href="#gifs">GIFs</a><a href="#logo">Logo &amp; icon</a><a href="#contact">Contact</a></nav>
+
+<h2 id="facts">Fact sheet</h2>
+<div class="card facts">
+  <div><span>Developer</span>Rivvy Games (solo developer, India)</div>
+  <div><span>Release date</span>November 21, 2026</div>
+  <div><span>Latest update</span>Escape the Factory (1.1), November 23, 2026</div>
+  <div><span>Platform</span>iOS (App Store)</div>
+  <div><span>Price</span>Free, with optional coin packs</div>
+  <div><span>Genre</span>Pixel-art endless runner / arcade action</div>
+  <div><span>Engine</span>Unity</div>
+  <div><span>App Store</span><a href="https://apps.apple.com/app/id6836386149">apps.apple.com/app/id6836386149</a></div>
+  <div><span>Website</span><a href="index.html">Rivvy home page</a></div>
+  <div><span>Videos</span><a href="https://www.youtube.com/@playrivvy">youtube.com/@playrivvy</a></div>
+</div>
+
+<h2 id="about">About the game</h2>
+<p><b>Run. Flip. Don't blink.</b></p>
+<p>The factory has gone haywire, and only one tiny robot can run through it. Rivvy auto-runs along floor and ceiling rails:
+tap to flip between them, swipe to switch rails, and swipe forward or back to dash-slice the factory crew. Giant bosses crash
+into the run, and each one has a weak spot to learn and cut.</p>
+<p>The <b>Escape the Factory</b> update adds 18 stages across 3 zones (Assembly Line, Foundry and Rail Yard). Each zone ends with
+a giant boss that wins Rivvy a new costume. Clear every stage and Rivvy rides the last train out of the factory at sunrise.
+Then go back for all 54 stars.</p>
+<p><b>Short description (one line):</b> A tiny robot flips between floor and ceiling rails and slices through giant bosses to escape a haywire pixel-art factory.</p>
+
+<h2 id="features">Features</h2>
+<ul>
+  <li>One-thumb controls: tap to flip, swipe to dash-slice and switch rails</li>
+  <li>Endless runs plus 18 stages in 3 zones, with up to 3 stars each</li>
+  <li>Giant bosses, each with its own weak spot</li>
+  <li>3 boss fights that win costumes and new powers (Steam Blast, Gator Dash, Roll)</li>
+  <li>25 factory crew robots, each with its own trick, collected in a logbook</li>
+  <li>Daily tasks, awards, Game Center leaderboards and achievements</li>
+  <li>All pixel art, sound effects and chiptune music are generated in code - no imported art or audio files</li>
+  <li>Plays offline</li>
+</ul>
+
+<h2 id="shots">Screenshots</h2>
+<p class="muted">Full size 2622 x 1206. Click a picture to open the original.</p>
+<div class="shots" id="shotList"></div>
+
+<h2 id="gifs">GIFs</h2>
+<div class="shots" id="gifList"></div>
+
+<h2 id="logo">Logo &amp; icon</h2>
+<div class="shots logos">
+  <a href="presskit/logo_rivvy.png"><img src="presskit/logo_rivvy.png" alt="RIVVY logo"><span>Logo (1640 x 568)</span></a>
+  <a href="presskit/icon_1024.png"><img src="presskit/icon_1024.png" alt="App icon"><span>App icon (1024 x 1024)</span></a>
+  <a href="presskit/rivvy_character.png"><img src="presskit/rivvy_character.png" alt="Rivvy the robot"><span>Rivvy character (pixel art, scale with nearest-neighbour)</span></a>
+</div>
+
+<h2 id="contact">Contact</h2>
+<div class="card">Press, review codes and interviews: <a href="mailto:rivvygames92@gmail.com">rivvygames92@gmail.com</a><br>
+<span class="muted">All screenshots, GIFs and art on this page may be used in coverage of the game.</span></div>
+</main>
+<footer>&copy; 2026 Rivvy Games &middot; <a href="index.html">Home</a> &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy Policy</a></footer>
+<script>
+const shots = [["01_new_giant_bosses","New giant bosses"],["02_three_zones","3 zones to break out"],["03_rail_yard","Outrun the Rail Yard"],
+  ["04_can_you_escape","Can you escape?"],["05_bosses_gator","Belt Gator boss"],["06_flip_slice","Flip and slice the crew"],
+  ["07_dodge","Dodge, flip, survive"],["08_giant_bosses","15 giant bosses"],["09_win_costumes","Beat the bosses, win costumes"],["10_splash","Title screen"]];
+document.getElementById("shotList").innerHTML = shots.map(([s,t]) =>
+  `<a href="presskit/screenshots/${s}.png"><img src="presskit/screenshots/${s}.png" alt="${t}" loading="lazy"><span>${t}</span></a>`).join("");
+const gifs = [["gif_boss_gator","Belt Gator boss fight"],["gif_rail_ripper","Rail Ripper boss"],["gif_flip_dodge","Flip and dodge"],["gif_slice_crew","Slicing the crew"]];
+document.getElementById("gifList").innerHTML = gifs.map(([f,t]) =>
+  `<a href="presskit/gifs/${f}.gif"><img src="presskit/gifs/${f}.gif" alt="${t}" loading="lazy"><span>${t}</span></a>`).join("");
+</script>
+</body></html>
