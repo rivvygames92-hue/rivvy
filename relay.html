@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rivvy Relay - your turn!</title>
+<meta property="og:title" content="Your turn in the Rivvy relay!">
+<meta property="og:description" content="Your friend ran their leg. Run the next one in Rivvy: Robot Runner - free on iPhone.">
+<meta property="og:image" content="https://rivvygames92-hue.github.io/rivvy/icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.relay-code{font-family:monospace;font-size:44px;letter-spacing:6px;color:#f8af30;background:#000;border:3px solid #f8af30;
+  display:inline-block;padding:10px 18px;margin:12px 0;border-radius:6px}
+.relay-btns a{display:block;max-width:320px;margin:12px auto;padding:14px;border-radius:8px;font-weight:bold;text-decoration:none}
+.relay-open{background:#00a800;color:#fff}
+.relay-store{background:#fff;color:#000}
+.relay-center{text-align:center}
+</style></head><body>
+<header><a href="index.html">RIVVY</a></header>
+<main class="relay-center">
+<h1>Your turn in the relay!</h1>
+<p>Your friend ran their leg in <b>Rivvy: Robot Runner</b>. Now run the next one.</p>
+<div id="code" class="relay-code">-------</div>
+<div class="relay-btns">
+<a id="open" class="relay-open" href="rivvy://relay">I have Rivvy - run my leg</a>
+<a class="relay-store" href="https://apps.apple.com/app/id6836386149">Get Rivvy free on the App Store</a>
+</div>
+<div class="card" style="text-align:left">
+<b>How it works</b>
+<ol>
+<li>Install Rivvy (free) and open it.</li>
+<li>Tap <b>RELAY</b>, then <b>ENTER A CODE</b>, and type the code above.</li>
+<li>Run until you lose. Your metres add to the team.</li>
+<li>Pass your new code to the next friend. 5 runners, one team distance!</li>
+</ol>
+</div>
+</main>
+<footer>&copy; 2026 Rivvy Games</footer>
+<script>
+// the code from ?c= - only the code's own characters are kept (nothing else from the link is ever shown)
+var raw = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+var code = raw.replace(/O/g,'0').replace(/[IL]/g,'1').replace(/[^0-9ABCDEFGHJKMNPQRSTWXYZ]/g,'').slice(0,12);
+if (code.length === 12) {
+  document.getElementById('code').textContent = code.slice(0,4) + '-' + code.slice(4,8) + '-' + code.slice(8);
+  document.getElementById('open').href = 'rivvy://relay?c=' + code;
+} else {
+  document.getElementById('code').textContent = 'NO CODE';
+}
+</script>
+</body></html>
